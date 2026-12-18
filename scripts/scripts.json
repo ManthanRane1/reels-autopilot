@@ -1,0 +1,1297 @@
+[
+ {
+  "id": "mulank-1",
+  "category": "mulank",
+  "voice": "hm_omega",
+  "speed": 1.04,
+  "tag": "MULANK 1",
+  "podium": "1",
+  "crown": true,
+  "podium_color": [
+   255,
+   226,
+   140
+  ],
+  "cta_pill": "APNA DIN CLAIM KARO",
+  "lines": [
+   {
+    "hi": "अगर आपका मूलांक एक है, तो ये वीडियो सिर्फ़ आपके लिए है।",
+    "caps": "AGAR AAPKA *MULANK *1 HAI | YE VIDEO *AAPKE LIYE",
+    "pose": "wave",
+    "props": [
+     "stars"
+    ]
+   },
+   {
+    "hi": "यानी आप किसी भी महीने की एक, दस, उन्नीस या अट्ठाईस तारीख को पैदा हुए हैं।",
+    "caps": "*1, *10, *19 YA *28 | TARIKH KO JANME HO",
+    "pose": "point_left",
+    "props": [
+     "chips:1|10|19|28"
+    ]
+   },
+   {
+    "hi": "सूर्य आपका स्वामी है, और आप जन्म से ही लीडर हैं।",
+    "caps": "*SURYA AAPKA SWAMI HAI | AAP *BORN LEADER",
+    "pose": "think_up",
+    "props": [
+     "orb:SURYA"
+    ]
+   },
+   {
+    "hi": "आपकी सबसे बड़ी ताक़त है, आत्मविश्वास और आगे बढ़कर रास्ता दिखाना।",
+    "caps": "AAPKI SABSE BADI *TAAKAT | *ATMAVISHWAS | AUR *LEADERSHIP",
+    "pose": "flex",
+    "props": [
+     "sunbig"
+    ]
+   },
+   {
+    "hi": "बस एक बात का ध्यान रखिए: ज़िद और ग़ुस्सा।",
+    "caps": "BAS EK BAAT KA *DHYAN | *ZIDD AUR GUSSA",
+    "pose": "sad",
+    "props": [
+     "cloud"
+    ]
+   },
+   {
+    "hi": "अपनी ताक़त को सही दिशा दीजिए, और आज ही एक नया क़दम उठाइए।",
+    "caps": "TAAKAT KO *SAHI DISHA DO | AAJ HI *EK NAYA KADAM",
+    "pose": "open",
+    "props": [
+     "sunbig",
+     "stars"
+    ]
+   },
+   {
+    "hi": "अगर आपका मूलांक एक है, तो कमेंट में एक लिखिए, और फ़ॉलो ज़रूर कीजिए।",
+    "caps": "MULANK 1 HAI? | COMMENT MEIN *1 LIKHO | *FOLLOW KARO",
+    "pose": "viewer",
+    "props": [
+     "sunbig",
+     "say:1"
+    ]
+   }
+  ],
+  "cover": {
+   "l2": "MULANK 1",
+   "sub": "YE VIDEO AAPKE LIYE",
+   "pill": "COMMENT MEIN 1 LIKHO",
+   "props": [
+    "confetti",
+    "sunbig"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "👑 Mulank 1 walo, ye video aapke liye!\n\nAgar aap kisi bhi mahine ki 1, 10, 19 ya 28 tarikh ko paida hue ho, toh aapka Mulank 1 hai. Swami: Surya.\n\nTaakat: atmavishwas aur leadership.\nDhyan rakho: zidd aur gussa.\n\nComment mein 1 likho aur apna din claim karo 👇\nAise aur videos ke liye follow karo ❤️"
+ },
+ {
+  "id": "money-3-steps",
+  "category": "money",
+  "voice": "hf_alpha",
+  "speed": 1.06,
+  "tag": "MANIFEST MONEY",
+  "podium": "₹",
+  "crown": false,
+  "podium_color": [
+   205,
+   232,
+   190
+  ],
+  "cta_pill": "FOLLOW + COMMENT MONEY",
+  "lines": [
+   {
+    "hi": "क्या आप पैसे को अपनी ज़िंदगी में बुलाना चाहते हैं? तो ये तीन क़दम ध्यान से देखिए।",
+    "caps": "PAISA *AAPKI ZINDAGI MEIN | AANE LAGE? | *YE 3 STEP DEKHO",
+    "pose": "wave",
+    "props": [
+     "coin"
+    ]
+   },
+   {
+    "hi": "पहला क़दम: साफ़ तय कीजिए कि आपको कितना पैसा चाहिए, और किसलिए।",
+    "caps": "SAAF TAY KARO | KITNA *PAISA CHAHIYE | AUR *KISLIYE",
+    "pose": "think_up",
+    "props": [
+     "step:STEP 1",
+     "bubble:₹ ???"
+    ]
+   },
+   {
+    "hi": "दूसरा क़दम: रोज़ दो मिनट आँखें बंद करके देखिए कि वो पैसा आपके पास आ चुका है।",
+    "caps": "ROZ *2 MINUTE | AANKHEN BAND KARO | DEKHO PAISA *AA CHUKA HAI",
+    "pose": "calm",
+    "props": [
+     "step:STEP 2",
+     "bubblenotes"
+    ]
+   },
+   {
+    "hi": "तीसरा क़दम, और सबसे ज़रूरी: उस दिशा में रोज़ एक छोटा काम कीजिए।",
+    "caps": "ROZ *EK CHHOTA KAAM | *ACTION | SABSE ZAROORI",
+    "pose": "point_right",
+    "props": [
+     "step:STEP 3",
+     "check:AAJ KA KAAM"
+    ]
+   },
+   {
+    "hi": "सिर्फ़ सोचने से पैसा नहीं आता। सोच और मेहनत साथ चलें, तभी रास्ते खुलते हैं।",
+    "caps": "SIRF SOCHNE SE *NAHI AATA | SOCH + *MEHNAT | TABHI *RAASTE KHULTE HAIN",
+    "pose": "open",
+    "props": [
+     "balance:SOCH|MEHNAT"
+    ]
+   },
+   {
+    "hi": "तो आज ही शुरू कीजिए, और ख़ुद पर भरोसा रखिए।",
+    "caps": "*AAJ HI SHURU KARO | KHUD PAR *BHAROSA RAKHO",
+    "pose": "cheer",
+    "props": [
+     "rain"
+    ]
+   },
+   {
+    "hi": "ऐसे और वीडियो के लिए फ़ॉलो कीजिए, और अपना पैसा क्लेम करने के लिए कमेंट में मनी लिखिए।",
+    "caps": "*FOLLOW KARO | COMMENT MEIN *MONEY LIKHO | *CLAIM KARO",
+    "pose": "viewer",
+    "props": [
+     "rain",
+     "say:MONEY"
+    ]
+   }
+  ],
+  "cover": {
+   "l1": "MANIFEST",
+   "l2": "MONEY",
+   "pill": "COMMENT MONEY TO CLAIM",
+   "props": [
+    "rain"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "Paisa aapki zindagi mein aane lage? 💸\n\nStep 1: Saaf tay karo kitna paisa chahiye aur kisliye.\nStep 2: Roz 2 minute aankhen band karke dekho ki paisa aa chuka hai.\nStep 3: Roz ek chhota kaam karo, action sabse zaroori hai.\n\nSirf sochne se paisa nahi aata. Soch + mehnat saath chalein, tabhi raaste khulte hain 💪\n\nComment mein MONEY likho aur apna paisa claim karo 👇\nAise aur videos ke liye follow karo."
+ },
+ {
+  "id": "love-breath",
+  "category": "love",
+  "voice": "hm_omega",
+  "speed": 1.0,
+  "tag": "LOVE MANIFEST",
+  "podium": "heart",
+  "crown": false,
+  "podium_color": [
+   255,
+   205,
+   220
+  ],
+  "cta_pill": "FOLLOW + COMMENT LOVE",
+  "lines": [
+   {
+    "hi": "आँखें बंद कीजिए, और उस प्यार को सोचिए जो आप अपनी ज़िंदगी में चाहते हैं।",
+    "caps": "AANKHEN *BAND KARO | SOCHO *WO PYAAR | JO AAP *CHAHTE HO",
+    "pose": "calm",
+    "props": [
+     "bigheart"
+    ]
+   },
+   {
+    "hi": "गहरी साँस लीजिए, और महसूस कीजिए कि आपका दिल धीरे-धीरे शांत हो रहा है।",
+    "caps": "*GEHRI SAANS LO | DIL *SHANT HO RAHA HAI",
+    "pose": "calm",
+    "props": [
+     "bubbleheart"
+    ]
+   },
+   {
+    "hi": "जब हम प्यार की कल्पना करते हैं, तो मन और शरीर दोनों को सुकून मिलता है।",
+    "caps": "PYAAR KI *KALPANA | MAN AUR SHARIR KO *SUKOON",
+    "pose": "open",
+    "props": [
+     "hearts"
+    ]
+   },
+   {
+    "hi": "ये जादू नहीं है, पर इससे आपका मन प्यार को पहचानना सीखता है।",
+    "caps": "YE *JAADU NAHI HAI | PAR MAN *PYAAR PEHCHANTA HAI",
+    "pose": "relax",
+    "props": [
+     "stars"
+    ]
+   },
+   {
+    "hi": "तो आज रात साँस अंदर लीजिए, और उस ख़ुशी को सोचिए जो आप महसूस करना चाहते हैं।",
+    "caps": "SAANS *ANDAR LO | SOCHO WO *KHUSHI | JO MAHSOOS KARNI HAI",
+    "pose": "calm",
+    "props": [
+     "bubbleheart"
+    ]
+   },
+   {
+    "hi": "साँस बाहर छोड़िए, और मान लीजिए कि आप प्यार के हक़दार हैं।",
+    "caps": "SAANS *BAHAR | MAANO AAP *PYAAR KE HAQDAAR HO",
+    "pose": "open",
+    "props": [
+     "hearts"
+    ]
+   },
+   {
+    "hi": "अगर आप तैयार हैं, तो कमेंट में लव लिखिए, और फ़ॉलो कीजिए।",
+    "caps": "READY HO? | COMMENT MEIN *LOVE LIKHO | *FOLLOW KARO",
+    "pose": "viewer",
+    "props": [
+     "hearts",
+     "say:LOVE"
+    ]
+   }
+  ],
+  "cover": {
+   "l1": "MANIFEST",
+   "l2": "LOVE",
+   "pill": "COMMENT LOVE TO CLAIM",
+   "props": [
+    "hearts"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "Aankhen band karo aur us pyaar ko socho jo tum apni zindagi mein chahte ho 💗\n\nGehri saans lo. Dil ko shant hone do. Ye jaadu nahi hai, par isse man pyaar ko pehchanna seekhta hai.\n\nSaans andar... saans bahar... aur maano ki tum pyaar ke haqdaar ho.\n\nComment mein LOVE likho agar tum ready ho 👇\nAise aur videos ke liye follow karo."
+ },
+ {
+  "id": "motivation-small-steps",
+  "category": "motivation",
+  "voice": "hf_alpha",
+  "speed": 1.02,
+  "tag": "DAILY MOTIVATION",
+  "podium": "star",
+  "crown": false,
+  "podium_color": [
+   255,
+   226,
+   170
+  ],
+  "cta_pill": "FOLLOW + COMMENT YES",
+  "lines": [
+   {
+    "hi": "अगर आप थक चुके हैं, तो ये वीडियो आपके लिए है।",
+    "caps": "AGAR AAP *THAK CHUKE HO | TOH *YE VIDEO AAPKE LIYE",
+    "pose": "sad",
+    "props": [
+     "cloud"
+    ]
+   },
+   {
+    "hi": "थकना बुरा नहीं है, रुक जाना बुरा है।",
+    "caps": "THAKNA *BURA NAHI | RUK JAANA *BURA HAI",
+    "pose": "sad",
+    "props": [
+     "cloud"
+    ]
+   },
+   {
+    "hi": "हर बड़ी चीज़ छोटे-छोटे क़दमों से बनती है।",
+    "caps": "HAR BADI CHEEZ | *CHHOTE KADMON SE BANTI HAI",
+    "pose": "point_right",
+    "props": [
+     "check:EK KADAM"
+    ]
+   },
+   {
+    "hi": "आज बस एक काम पूरा कीजिए, चाहे वो कितना भी छोटा हो।",
+    "caps": "AAJ BAS *EK KAAM | CHAHE *KITNA BHI CHHOTA HO",
+    "pose": "flex",
+    "props": [
+     "check:EK KAAM",
+     "stars"
+    ]
+   },
+   {
+    "hi": "कल शायद आपको नतीजा न दिखे, लेकिन आप आगे ज़रूर बढ़ चुके होंगे।",
+    "caps": "KAL SHAYAD *NATIJA NA DIKHE | PAR AAP *AAGE BADH CHUKE HONGE",
+    "pose": "open",
+    "props": [
+     "sunbig"
+    ]
+   },
+   {
+    "hi": "इसलिए रुकिए मत, धीरे चलिए, पर चलते रहिए।",
+    "caps": "*RUKO MAT | DHEERE CHALO | PAR *CHALTE RAHO",
+    "pose": "cheer",
+    "props": [
+     "sunbig",
+     "confetti"
+    ]
+   },
+   {
+    "hi": "अगर आप तैयार हैं, तो कमेंट में यस लिखिए, और फ़ॉलो कीजिए।",
+    "caps": "TAIYAR HO? | COMMENT MEIN *YES LIKHO | *FOLLOW KARO",
+    "pose": "viewer",
+    "props": [
+     "sunbig",
+     "say:YES"
+    ]
+   }
+  ],
+  "cover": {
+   "l1": "THAK GAYE HO?",
+   "l2": "RUKO MAT",
+   "pill": "COMMENT YES IF READY",
+   "props": [
+    "sunbig",
+    "confetti"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "Agar aap thak chuke ho, toh ye video aapke liye hai 🌅\n\nThakna bura nahi hai, ruk jaana bura hai. Har badi cheez chhote kadmon se banti hai.\nAaj bas ek kaam poora karo, chahe wo kitna bhi chhota ho.\n\nDheere chalo, par chalte raho 💪\n\nComment mein YES likho agar aap ready ho 👇\nAise aur videos ke liye follow karo."
+ },
+ {
+  "id": "mulank-2",
+  "category": "mulank",
+  "voice": "hm_omega",
+  "speed": 1.04,
+  "tag": "MULANK 2",
+  "podium": "2",
+  "crown": true,
+  "podium_color": [
+   255,
+   226,
+   140
+  ],
+  "cta_pill": "APNA DIN CLAIM KARO",
+  "lines": [
+   {
+    "hi": "अगर आपका मूलांक दो है, तो ये वीडियो सिर्फ़ आपके लिए है।",
+    "caps": "AGAR AAPKA *MULANK *2 HAI | YE VIDEO *AAPKE LIYE",
+    "pose": "wave",
+    "props": [
+     "stars"
+    ]
+   },
+   {
+    "hi": "यानी आप किसी भी महीने की दो, ग्यारह, बीस या उनतीस तारीख को पैदा हुए हैं।",
+    "caps": "*2, *11, *20 YA *29 | TARIKH KO JANME HO",
+    "pose": "point_left",
+    "props": [
+     "chips:2|11|20|29"
+    ]
+   },
+   {
+    "hi": "चंद्रमा आपका स्वामी है, और आप संवेदनशील और समझदार हैं।",
+    "caps": "*CHANDRA AAPKA SWAMI HAI | AAP *SAMVEDANSHEEL AUR *SAMAJHDAAR",
+    "pose": "think_up",
+    "props": [
+     "orb:CHANDRA"
+    ]
+   },
+   {
+    "hi": "आपकी सबसे बड़ी ताक़त है, लोगों को जोड़ना और शांति से रास्ता निकालना।",
+    "caps": "AAPKI SABSE BADI *TAAKAT | *LOGON KO *JODNA | AUR *SHANTI SE RAASTA",
+    "pose": "flex",
+    "props": [
+     "sunbig"
+    ]
+   },
+   {
+    "hi": "बस एक बात का ध्यान रखिए: ज़्यादा सोचना और खुद पर शक करना।",
+    "caps": "BAS EK BAAT KA *DHYAN | *ZYADA SOCHNA | AUR KHUD PAR *SHAK",
+    "pose": "sad",
+    "props": [
+     "cloud"
+    ]
+   },
+   {
+    "hi": "अपनी भावनाओं को ताक़त बनाइए, और आज ही एक नया क़दम उठाइए।",
+    "caps": "BHAAVNAON KO *TAAKAT BANAO | AAJ HI *EK NAYA KADAM",
+    "pose": "open",
+    "props": [
+     "sunbig",
+     "stars"
+    ]
+   },
+   {
+    "hi": "अगर आपका मूलांक दो है, तो कमेंट में दो लिखिए, और फ़ॉलो ज़रूर कीजिए।",
+    "caps": "MULANK 2 HAI? | COMMENT MEIN *2 LIKHO | *FOLLOW KARO",
+    "pose": "viewer",
+    "props": [
+     "sunbig",
+     "say:2"
+    ]
+   }
+  ],
+  "cover": {
+   "l2": "MULANK 2",
+   "sub": "YE VIDEO AAPKE LIYE",
+   "pill": "COMMENT MEIN 2 LIKHO",
+   "props": [
+    "confetti",
+    "sunbig"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "👑 Mulank 2 walo, ye video aapke liye!\n\nAgar aap kisi bhi mahine ki 2, 11, 20 ya 29 tarikh ko paida hue ho, toh aapka Mulank 2 hai. Swami: Chandra.\n\nTaakat: logon ko jodna aur shanti se raasta nikalna.\nDhyan rakho: zyada sochna aur khud par shak.\n\nComment mein 2 likho aur apna din claim karo 👇\nAise aur videos ke liye follow karo ❤️"
+ },
+ {
+  "id": "mulank-3",
+  "category": "mulank",
+  "voice": "hf_alpha",
+  "speed": 1.04,
+  "tag": "MULANK 3",
+  "podium": "3",
+  "crown": true,
+  "podium_color": [
+   255,
+   226,
+   140
+  ],
+  "cta_pill": "APNA DIN CLAIM KARO",
+  "lines": [
+   {
+    "hi": "अगर आपका मूलांक तीन है, तो ये वीडियो सिर्फ़ आपके लिए है।",
+    "caps": "AGAR AAPKA *MULANK *3 HAI | YE VIDEO *AAPKE LIYE",
+    "pose": "wave",
+    "props": [
+     "stars"
+    ]
+   },
+   {
+    "hi": "यानी आप किसी भी महीने की तीन, बारह, इक्कीस या तीस तारीख को पैदा हुए हैं।",
+    "caps": "*3, *12, *21 YA *30 | TARIKH KO JANME HO",
+    "pose": "point_left",
+    "props": [
+     "chips:3|12|21|30"
+    ]
+   },
+   {
+    "hi": "गुरु आपका स्वामी है, और आप रचनात्मक और आशावादी हैं।",
+    "caps": "*GURU AAPKA SWAMI HAI | AAP *CREATIVE AUR *ASHAAVAADI",
+    "pose": "think_up",
+    "props": [
+     "orb:GURU"
+    ]
+   },
+   {
+    "hi": "आपकी सबसे बड़ी ताक़त है, नए आइडिया और सबको प्रेरित करने की कला।",
+    "caps": "AAPKI SABSE BADI *TAAKAT | *NAYE *IDEAS | AUR SABKO *PRERIT KARNA",
+    "pose": "flex",
+    "props": [
+     "sunbig"
+    ]
+   },
+   {
+    "hi": "बस एक बात का ध्यान रखिए: एक साथ बहुत सारे काम पकड़ लेना।",
+    "caps": "BAS EK BAAT KA *DHYAN | *EK SAATH | BAHUT SAARE *KAAM",
+    "pose": "sad",
+    "props": [
+     "cloud"
+    ]
+   },
+   {
+    "hi": "एक लक्ष्य चुनिए और उसे पूरा कीजिए, और आज ही एक नया क़दम उठाइए।",
+    "caps": "EK *LAKSHYA CHUNO | AUR *POORA KARO | AAJ HI *EK NAYA KADAM",
+    "pose": "open",
+    "props": [
+     "sunbig",
+     "stars"
+    ]
+   },
+   {
+    "hi": "अगर आपका मूलांक तीन है, तो कमेंट में तीन लिखिए, और फ़ॉलो ज़रूर कीजिए।",
+    "caps": "MULANK 3 HAI? | COMMENT MEIN *3 LIKHO | *FOLLOW KARO",
+    "pose": "viewer",
+    "props": [
+     "sunbig",
+     "say:3"
+    ]
+   }
+  ],
+  "cover": {
+   "l2": "MULANK 3",
+   "sub": "YE VIDEO AAPKE LIYE",
+   "pill": "COMMENT MEIN 3 LIKHO",
+   "props": [
+    "confetti",
+    "sunbig"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "👑 Mulank 3 walo, ye video aapke liye!\n\nAgar aap kisi bhi mahine ki 3, 12, 21 ya 30 tarikh ko paida hue ho, toh aapka Mulank 3 hai. Swami: Guru.\n\nTaakat: naye ideas aur sabko prerit karna.\nDhyan rakho: ek saath bahut saare kaam pakad lena.\n\nComment mein 3 likho aur apna din claim karo 👇\nAise aur videos ke liye follow karo ❤️"
+ },
+ {
+  "id": "money-3-habits",
+  "category": "money",
+  "voice": "hm_omega",
+  "speed": 1.06,
+  "tag": "MONEY HABITS",
+  "podium": "₹",
+  "crown": false,
+  "podium_color": [
+   205,
+   232,
+   190
+  ],
+  "cta_pill": "FOLLOW + COMMENT MONEY",
+  "lines": [
+   {
+    "hi": "पैसा सिर्फ़ कमाने से नहीं, सँभालने से भी बढ़ता है। ये तीन आदतें अपनाइए।",
+    "caps": "PAISA SIRF *KAMANE SE NAHI | *SAMBHALNE SE BHI | YE *3 AADATEN",
+    "pose": "wave",
+    "props": [
+     "coin"
+    ]
+   },
+   {
+    "hi": "पहली आदत: हर ख़र्च लिखिए, ताकि पता रहे कि पैसा जा कहाँ रहा है।",
+    "caps": "*AADAT 1 | HAR *KHARCH LIKHO | PAISA KAHAN JAA RAHA HAI",
+    "pose": "point_right",
+    "props": [
+     "step:AADAT 1",
+     "check:KHARCH LIKHO"
+    ]
+   },
+   {
+    "hi": "दूसरी आदत: सैलरी आते ही सबसे पहले बचत अलग कीजिए।",
+    "caps": "*AADAT 2 | SALARY AATE HI | *PEHLE BACHAT",
+    "pose": "think_up",
+    "props": [
+     "step:AADAT 2",
+     "bubblenotes"
+    ]
+   },
+   {
+    "hi": "तीसरी आदत: हर महीने एक नई स्किल सीखिए, जो आपकी कमाई बढ़ा सके।",
+    "caps": "*AADAT 3 | HAR MAHINE *EK NAYI SKILL | KAMAI BADHAO",
+    "pose": "flex",
+    "props": [
+     "step:AADAT 3",
+     "stars"
+    ]
+   },
+   {
+    "hi": "ये आदतें छोटी लगती हैं, पर कुछ महीनों में फ़र्क़ साफ़ दिखने लगता है।",
+    "caps": "AADATEN *CHHOTI LAGTI HAIN | PAR *FARK BADA HOTA HAI",
+    "pose": "open",
+    "props": [
+     "coin"
+    ]
+   },
+   {
+    "hi": "आज से पहली आदत शुरू कीजिए, और ख़ुद पर भरोसा रखिए।",
+    "caps": "*AAJ SE SHURU KARO | KHUD PAR *BHAROSA",
+    "pose": "cheer",
+    "props": [
+     "rain"
+    ]
+   },
+   {
+    "hi": "ऐसे और वीडियो के लिए फ़ॉलो कीजिए, और अपना पैसा क्लेम करने के लिए कमेंट में मनी लिखिए।",
+    "caps": "*FOLLOW KARO | COMMENT MEIN *MONEY LIKHO | *CLAIM KARO",
+    "pose": "viewer",
+    "props": [
+     "rain",
+     "say:MONEY"
+    ]
+   }
+  ],
+  "cover": {
+   "l1": "PAISE KI",
+   "l2": "3 AADATEN",
+   "pill": "COMMENT MONEY TO CLAIM",
+   "props": [
+    "rain"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "Paisa kamana ek baat hai, sambhalna doosri 💸\n\nAadat 1: Har kharch likho.\nAadat 2: Salary aate hi pehle bachat alag karo.\nAadat 3: Har mahine ek nayi skill seekho.\n\nYe aadatein chhoti lagti hain, par kuch mahino mein fark dikhta hai 💪\n\nComment mein MONEY likho aur apna paisa claim karo 👇\nAise aur videos ke liye follow karo."
+ },
+ {
+  "id": "mulank-4",
+  "category": "mulank",
+  "voice": "hf_alpha",
+  "speed": 1.04,
+  "tag": "MULANK 4",
+  "podium": "4",
+  "crown": true,
+  "podium_color": [
+   255,
+   226,
+   140
+  ],
+  "cta_pill": "APNA DIN CLAIM KARO",
+  "lines": [
+   {
+    "hi": "अगर आपका मूलांक चार है, तो ये वीडियो सिर्फ़ आपके लिए है।",
+    "caps": "AGAR AAPKA *MULANK *4 HAI | YE VIDEO *AAPKE LIYE",
+    "pose": "wave",
+    "props": [
+     "stars"
+    ]
+   },
+   {
+    "hi": "यानी आप किसी भी महीने की चार, तेरह, बाईस या इकतीस तारीख को पैदा हुए हैं।",
+    "caps": "*4, *13, *22 YA *31 | TARIKH KO JANME HO",
+    "pose": "point_left",
+    "props": [
+     "chips:4|13|22|31"
+    ]
+   },
+   {
+    "hi": "राहु आपका स्वामी है, और आप मेहनती और अलग सोच वाले हैं।",
+    "caps": "*RAHU AAPKA SWAMI HAI | AAP *MEHNATI AUR *ALAG SOCH",
+    "pose": "think_up",
+    "props": [
+     "orb:RAHU"
+    ]
+   },
+   {
+    "hi": "आपकी सबसे बड़ी ताक़त है, लगातार मेहनत और व्यावहारिक सोच।",
+    "caps": "AAPKI SABSE BADI *TAAKAT | *LAGATAAR *MEHNAT | AUR *PRACTICAL SOCH",
+    "pose": "flex",
+    "props": [
+     "sunbig"
+    ]
+   },
+   {
+    "hi": "बस एक बात का ध्यान रखिए: ज़िद और अचानक आने वाले उतार-चढ़ाव।",
+    "caps": "BAS EK BAAT KA *DHYAN | *ZIDD AUR | ACHANAK *UTAAR CHADHAAV",
+    "pose": "sad",
+    "props": [
+     "cloud"
+    ]
+   },
+   {
+    "hi": "योजना बनाइए और धैर्य रखिए, और आज ही एक नया क़दम उठाइए।",
+    "caps": "PLAN BANAO | AUR *DHAIRYA RAKHO | AAJ HI *EK NAYA KADAM",
+    "pose": "open",
+    "props": [
+     "sunbig",
+     "stars"
+    ]
+   },
+   {
+    "hi": "अगर आपका मूलांक चार है, तो कमेंट में चार लिखिए, और फ़ॉलो ज़रूर कीजिए।",
+    "caps": "MULANK 4 HAI? | COMMENT MEIN *4 LIKHO | *FOLLOW KARO",
+    "pose": "viewer",
+    "props": [
+     "sunbig",
+     "say:4"
+    ]
+   }
+  ],
+  "cover": {
+   "l2": "MULANK 4",
+   "sub": "YE VIDEO AAPKE LIYE",
+   "pill": "COMMENT MEIN 4 LIKHO",
+   "props": [
+    "confetti",
+    "sunbig"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "👑 Mulank 4 walo, ye video aapke liye!\n\nAgar aap kisi bhi mahine ki 4, 13, 22 ya 31 tarikh ko paida hue ho, toh aapka Mulank 4 hai. Swami: Rahu.\n\nTaakat: lagataar mehnat aur practical soch.\nDhyan rakho: zidd aur achanak utaar chadhaav.\n\nComment mein 4 likho aur apna din claim karo 👇\nAise aur videos ke liye follow karo ❤️"
+ },
+ {
+  "id": "mulank-5",
+  "category": "mulank",
+  "voice": "hm_omega",
+  "speed": 1.04,
+  "tag": "MULANK 5",
+  "podium": "5",
+  "crown": true,
+  "podium_color": [
+   255,
+   226,
+   140
+  ],
+  "cta_pill": "APNA DIN CLAIM KARO",
+  "lines": [
+   {
+    "hi": "अगर आपका मूलांक पाँच है, तो ये वीडियो सिर्फ़ आपके लिए है।",
+    "caps": "AGAR AAPKA *MULANK *5 HAI | YE VIDEO *AAPKE LIYE",
+    "pose": "wave",
+    "props": [
+     "stars"
+    ]
+   },
+   {
+    "hi": "यानी आप किसी भी महीने की पाँच, चौदह या तेईस तारीख को पैदा हुए हैं।",
+    "caps": "*5, *14 YA *23 | TARIKH KO JANME HO",
+    "pose": "point_left",
+    "props": [
+     "chips:5|14|23"
+    ]
+   },
+   {
+    "hi": "बुध आपका स्वामी है, और आप तेज़ दिमाग़ वाले और बातचीत में माहिर हैं।",
+    "caps": "*BUDH AAPKA SWAMI HAI | AAP *TEZ DIMAAG | AUR *BAATCHEET MEIN MAAHIR",
+    "pose": "think_up",
+    "props": [
+     "orb:BUDH"
+    ]
+   },
+   {
+    "hi": "आपकी सबसे बड़ी ताक़त है, जल्दी सीखना और हर हालात में ढल जाना।",
+    "caps": "AAPKI SABSE BADI *TAAKAT | *JALDI *SEEKHNA | AUR HAR HAAL MEIN *DHAL JAANA",
+    "pose": "flex",
+    "props": [
+     "sunbig"
+    ]
+   },
+   {
+    "hi": "बस एक बात का ध्यान रखिए: बेचैनी और जल्दबाज़ी।",
+    "caps": "BAS EK BAAT KA *DHYAN | *BECHAINI AUR *JALDBAAZI",
+    "pose": "sad",
+    "props": [
+     "cloud"
+    ]
+   },
+   {
+    "hi": "एक काम पर टिके रहने की आदत डालिए, और आज ही एक नया क़दम उठाइए।",
+    "caps": "EK KAAM PAR *TIKNE KI | AADAT DAALO | AAJ HI *EK NAYA KADAM",
+    "pose": "open",
+    "props": [
+     "sunbig",
+     "stars"
+    ]
+   },
+   {
+    "hi": "अगर आपका मूलांक पाँच है, तो कमेंट में पाँच लिखिए, और फ़ॉलो ज़रूर कीजिए।",
+    "caps": "MULANK 5 HAI? | COMMENT MEIN *5 LIKHO | *FOLLOW KARO",
+    "pose": "viewer",
+    "props": [
+     "sunbig",
+     "say:5"
+    ]
+   }
+  ],
+  "cover": {
+   "l2": "MULANK 5",
+   "sub": "YE VIDEO AAPKE LIYE",
+   "pill": "COMMENT MEIN 5 LIKHO",
+   "props": [
+    "confetti",
+    "sunbig"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "👑 Mulank 5 walo, ye video aapke liye!\n\nAgar aap kisi bhi mahine ki 5, 14 ya 23 tarikh ko paida hue ho, toh aapka Mulank 5 hai. Swami: Budh.\n\nTaakat: jaldi seekhna aur har haal mein dhal jana.\nDhyan rakho: bechaini aur jaldbaazi.\n\nComment mein 5 likho aur apna din claim karo 👇\nAise aur videos ke liye follow karo ❤️"
+ },
+ {
+  "id": "love-self",
+  "category": "love",
+  "voice": "hf_alpha",
+  "speed": 1.02,
+  "tag": "SELF LOVE",
+  "podium": "heart",
+  "crown": false,
+  "podium_color": [
+   255,
+   205,
+   220
+  ],
+  "cta_pill": "FOLLOW + COMMENT LOVE",
+  "lines": [
+   {
+    "hi": "प्यार पाने से पहले, ख़ुद से प्यार करना सीखिए। ये तीन बातें ख़ुद से कहिए।",
+    "caps": "PYAAR PAANE SE PEHLE | *KHUD SE PYAAR | YE *3 BAATEN KAHO",
+    "pose": "wave",
+    "props": [
+     "bigheart"
+    ]
+   },
+   {
+    "hi": "पहली बात: मेरी अपनी एक अहमियत है।",
+    "caps": "*BAAT 1 | MERI *APNI AHMIYAT HAI",
+    "pose": "point_right",
+    "props": [
+     "step:BAAT 1",
+     "bubble:KHAAS HOON"
+    ]
+   },
+   {
+    "hi": "दूसरी बात: मुझे अपनी सीमाएँ तय करने का हक़ है।",
+    "caps": "*BAAT 2 | MUJHE *LIMITS TAY KARNE KA | *HAQ HAI",
+    "pose": "point_right",
+    "props": [
+     "step:BAAT 2",
+     "check:MERI LIMITS"
+    ]
+   },
+   {
+    "hi": "तीसरी बात: मैं प्यार और सम्मान, दोनों के लायक़ हूँ।",
+    "caps": "*BAAT 3 | PYAAR AUR *SAMMAN | DONO KE *LAYAK",
+    "pose": "open",
+    "props": [
+     "step:BAAT 3",
+     "bubbleheart"
+    ]
+   },
+   {
+    "hi": "जब आप ख़ुद की क़द्र करते हैं, तो दूसरे भी आपकी क़द्र करना सीखते हैं।",
+    "caps": "JAB AAP *KHUD KI QADR KARTE HO | DOOSRE BHI *SEEKHTE HAIN",
+    "pose": "open",
+    "props": [
+     "hearts"
+    ]
+   },
+   {
+    "hi": "आज इन तीनों बातों को आईने में ख़ुद से कहिए।",
+    "caps": "AAJ *AAINE MEIN | YE *3 BAATEN | KHUD SE KAHO",
+    "pose": "cheer",
+    "props": [
+     "stars"
+    ]
+   },
+   {
+    "hi": "ऐसे और वीडियो के लिए फ़ॉलो कीजिए, और कमेंट में लव लिखिए।",
+    "caps": "*FOLLOW KARO | COMMENT MEIN *LOVE LIKHO | *CLAIM KARO",
+    "pose": "viewer",
+    "props": [
+     "hearts",
+     "say:LOVE"
+    ]
+   }
+  ],
+  "cover": {
+   "l1": "PEHLE KHUD SE",
+   "l2": "PYAAR",
+   "pill": "COMMENT LOVE TO CLAIM",
+   "props": [
+    "hearts"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "Pyaar paane se pehle khud se pyaar karna seekho 💗\n\nBaat 1: Meri apni ek ahmiyat hai.\nBaat 2: Mujhe apni limits tay karne ka haq hai.\nBaat 3: Main pyaar aur samman, dono ke layak hoon.\n\nAaj ye teen baatein aaine mein khud se kaho.\n\nComment mein LOVE likho aur apna pyaar claim karo 👇\nAise aur videos ke liye follow karo."
+ },
+ {
+  "id": "mulank-6",
+  "category": "mulank",
+  "voice": "hm_omega",
+  "speed": 1.04,
+  "tag": "MULANK 6",
+  "podium": "6",
+  "crown": true,
+  "podium_color": [
+   255,
+   226,
+   140
+  ],
+  "cta_pill": "APNA DIN CLAIM KARO",
+  "lines": [
+   {
+    "hi": "अगर आपका मूलांक छह है, तो ये वीडियो सिर्फ़ आपके लिए है।",
+    "caps": "AGAR AAPKA *MULANK *6 HAI | YE VIDEO *AAPKE LIYE",
+    "pose": "wave",
+    "props": [
+     "stars"
+    ]
+   },
+   {
+    "hi": "यानी आप किसी भी महीने की छह, पंद्रह या चौबीस तारीख को पैदा हुए हैं।",
+    "caps": "*6, *15 YA *24 | TARIKH KO JANME HO",
+    "pose": "point_left",
+    "props": [
+     "chips:6|15|24"
+    ]
+   },
+   {
+    "hi": "शुक्र आपका स्वामी है, और आप प्यार करने वाले और परिवार को अहमियत देने वाले हैं।",
+    "caps": "*SHUKRA AAPKA SWAMI HAI | AAP *PYAAR KARNE WALE | AUR *PARIVAAR WALE",
+    "pose": "think_up",
+    "props": [
+     "orb:SHUKRA"
+    ]
+   },
+   {
+    "hi": "आपकी सबसे बड़ी ताक़त है, रिश्ते निभाना और माहौल को सुंदर बनाना।",
+    "caps": "AAPKI SABSE BADI *TAAKAT | *RISHTE *NIBHAANA | AUR MAAHOL *SUNDAR BANANA",
+    "pose": "flex",
+    "props": [
+     "sunbig"
+    ]
+   },
+   {
+    "hi": "बस एक बात का ध्यान रखिए: दूसरों को खुश करने में खुद को भूल जाना।",
+    "caps": "BAS EK BAAT KA *DHYAN | *DOOSRON KO KHUSH KARTE | *KHUD KO BHOOL JAANA",
+    "pose": "sad",
+    "props": [
+     "cloud"
+    ]
+   },
+   {
+    "hi": "अपने लिए भी वक़्त निकालिए, और आज ही एक नया क़दम उठाइए।",
+    "caps": "APNE LIYE BHI | *WAQT NIKAALO | AAJ HI *EK NAYA KADAM",
+    "pose": "open",
+    "props": [
+     "sunbig",
+     "stars"
+    ]
+   },
+   {
+    "hi": "अगर आपका मूलांक छह है, तो कमेंट में छह लिखिए, और फ़ॉलो ज़रूर कीजिए।",
+    "caps": "MULANK 6 HAI? | COMMENT MEIN *6 LIKHO | *FOLLOW KARO",
+    "pose": "viewer",
+    "props": [
+     "sunbig",
+     "say:6"
+    ]
+   }
+  ],
+  "cover": {
+   "l2": "MULANK 6",
+   "sub": "YE VIDEO AAPKE LIYE",
+   "pill": "COMMENT MEIN 6 LIKHO",
+   "props": [
+    "confetti",
+    "sunbig"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "👑 Mulank 6 walo, ye video aapke liye!\n\nAgar aap kisi bhi mahine ki 6, 15 ya 24 tarikh ko paida hue ho, toh aapka Mulank 6 hai. Swami: Shukra.\n\nTaakat: rishte nibhana aur maahol sundar banana.\nDhyan rakho: doosron ko khush karte karte khud ko bhool jana.\n\nComment mein 6 likho aur apna din claim karo 👇\nAise aur videos ke liye follow karo ❤️"
+ },
+ {
+  "id": "mulank-7",
+  "category": "mulank",
+  "voice": "hf_alpha",
+  "speed": 1.04,
+  "tag": "MULANK 7",
+  "podium": "7",
+  "crown": true,
+  "podium_color": [
+   255,
+   226,
+   140
+  ],
+  "cta_pill": "APNA DIN CLAIM KARO",
+  "lines": [
+   {
+    "hi": "अगर आपका मूलांक सात है, तो ये वीडियो सिर्फ़ आपके लिए है।",
+    "caps": "AGAR AAPKA *MULANK *7 HAI | YE VIDEO *AAPKE LIYE",
+    "pose": "wave",
+    "props": [
+     "stars"
+    ]
+   },
+   {
+    "hi": "यानी आप किसी भी महीने की सात, सोलह या पच्चीस तारीख को पैदा हुए हैं।",
+    "caps": "*7, *16 YA *25 | TARIKH KO JANME HO",
+    "pose": "point_left",
+    "props": [
+     "chips:7|16|25"
+    ]
+   },
+   {
+    "hi": "केतु आपका स्वामी है, और आप गहरी सोच वाले और शांत हैं।",
+    "caps": "*KETU AAPKA SWAMI HAI | AAP *GEHRI SOCH WALE | AUR *SHAANT",
+    "pose": "think_up",
+    "props": [
+     "orb:KETU"
+    ]
+   },
+   {
+    "hi": "आपकी सबसे बड़ी ताक़त है, अंदर की समझ और अकेले में सोचने की ताक़त।",
+    "caps": "AAPKI SABSE BADI *TAAKAT | *ANDAR KI *SAMAJH | AUR *GEHRI SOCH",
+    "pose": "flex",
+    "props": [
+     "sunbig"
+    ]
+   },
+   {
+    "hi": "बस एक बात का ध्यान रखिए: अपनी बात दिल में दबाकर रखना।",
+    "caps": "BAS EK BAAT KA *DHYAN | *APNI BAAT *DIL MEIN | *DABAKAR RAKHNA",
+    "pose": "sad",
+    "props": [
+     "cloud"
+    ]
+   },
+   {
+    "hi": "अपने विचार भरोसेमंद लोगों से बाँटिए, और आज ही एक नया क़दम उठाइए।",
+    "caps": "VICHAAR *BAANTO | BHAROSEMAND LOGON SE | AAJ HI *EK NAYA KADAM",
+    "pose": "open",
+    "props": [
+     "sunbig",
+     "stars"
+    ]
+   },
+   {
+    "hi": "अगर आपका मूलांक सात है, तो कमेंट में सात लिखिए, और फ़ॉलो ज़रूर कीजिए।",
+    "caps": "MULANK 7 HAI? | COMMENT MEIN *7 LIKHO | *FOLLOW KARO",
+    "pose": "viewer",
+    "props": [
+     "sunbig",
+     "say:7"
+    ]
+   }
+  ],
+  "cover": {
+   "l2": "MULANK 7",
+   "sub": "YE VIDEO AAPKE LIYE",
+   "pill": "COMMENT MEIN 7 LIKHO",
+   "props": [
+    "confetti",
+    "sunbig"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "👑 Mulank 7 walo, ye video aapke liye!\n\nAgar aap kisi bhi mahine ki 7, 16 ya 25 tarikh ko paida hue ho, toh aapka Mulank 7 hai. Swami: Ketu.\n\nTaakat: andar ki samajh aur akele mein sochne ki taakat.\nDhyan rakho: apni baat dil mein dabakar rakhna.\n\nComment mein 7 likho aur apna din claim karo 👇\nAise aur videos ke liye follow karo ❤️"
+ },
+ {
+  "id": "motivation-morning",
+  "category": "motivation",
+  "voice": "hm_omega",
+  "speed": 1.04,
+  "tag": "DAILY MOTIVATION",
+  "podium": "star",
+  "crown": false,
+  "podium_color": [
+   255,
+   226,
+   170
+  ],
+  "cta_pill": "FOLLOW + COMMENT YES",
+  "lines": [
+   {
+    "hi": "सुबह उठते ही अपना दिन बदलने के तीन आसान तरीक़े।",
+    "caps": "DIN BADALNE KE | *3 AASAAN TAREEKE",
+    "pose": "wave",
+    "props": [
+     "sun"
+    ]
+   },
+   {
+    "hi": "पहला: उठते ही फ़ोन नहीं, पाँच मिनट अपने लिए निकालिए।",
+    "caps": "*PEHLA | PHONE NAHI | *5 MINUTE APNE LIYE",
+    "pose": "point_right",
+    "props": [
+     "step:TIP 1",
+     "check:5 MINUTE"
+    ]
+   },
+   {
+    "hi": "दूसरा: आज के तीन ज़रूरी काम लिख लीजिए।",
+    "caps": "*DOOSRA | AAJ KE *3 ZAROORI KAAM | LIKH LO",
+    "pose": "think_up",
+    "props": [
+     "step:TIP 2",
+     "bubble:1 2 3"
+    ]
+   },
+   {
+    "hi": "तीसरा: ख़ुद से कहिए, आज मेरी पूरी कोशिश होगी।",
+    "caps": "*TEESRA | KHUD SE KAHO | AAJ MERI *POORI KOSHISH HOGI",
+    "pose": "flex",
+    "props": [
+     "step:TIP 3",
+     "stars"
+    ]
+   },
+   {
+    "hi": "ये तीन छोटी आदतें आपके पूरे दिन की दिशा तय कर देती हैं।",
+    "caps": "YE *3 CHHOTI AADATEN | PURE DIN KI *DISHA",
+    "pose": "open",
+    "props": [
+     "sunbig"
+    ]
+   },
+   {
+    "hi": "कल सुबह से नहीं, आज रात से तैयारी शुरू कीजिए।",
+    "caps": "KAL SUBAH SE NAHI | *AAJ RAAT SE TAIYARI",
+    "pose": "cheer",
+    "props": [
+     "sunbig",
+     "stars"
+    ]
+   },
+   {
+    "hi": "अगर आप तैयार हैं, तो कमेंट में यस लिखिए, और फ़ॉलो कीजिए।",
+    "caps": "TAIYAR HO? | COMMENT MEIN *YES LIKHO | *FOLLOW KARO",
+    "pose": "viewer",
+    "props": [
+     "sunbig",
+     "say:YES"
+    ]
+   }
+  ],
+  "cover": {
+   "l1": "SUBAH KE",
+   "l2": "3 TIPS",
+   "pill": "COMMENT YES IF READY",
+   "props": [
+    "sunbig",
+    "stars"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "Subah ka din badalne ke 3 aasaan tareeke ☀️\n\nTip 1: Uthte hi phone nahi, 5 minute apne liye.\nTip 2: Aaj ke 3 zaroori kaam likh lo.\nTip 3: Khud se kaho, aaj meri poori koshish hogi.\n\nKal subah se nahi, aaj raat se taiyari shuru karo 🌅\n\nComment mein YES likho agar aap ready ho 👇\nAise aur videos ke liye follow karo."
+ },
+ {
+  "id": "mulank-8",
+  "category": "mulank",
+  "voice": "hf_alpha",
+  "speed": 1.04,
+  "tag": "MULANK 8",
+  "podium": "8",
+  "crown": true,
+  "podium_color": [
+   255,
+   226,
+   140
+  ],
+  "cta_pill": "APNA DIN CLAIM KARO",
+  "lines": [
+   {
+    "hi": "अगर आपका मूलांक आठ है, तो ये वीडियो सिर्फ़ आपके लिए है।",
+    "caps": "AGAR AAPKA *MULANK *8 HAI | YE VIDEO *AAPKE LIYE",
+    "pose": "wave",
+    "props": [
+     "stars"
+    ]
+   },
+   {
+    "hi": "यानी आप किसी भी महीने की आठ, सत्रह या छब्बीस तारीख को पैदा हुए हैं।",
+    "caps": "*8, *17 YA *26 | TARIKH KO JANME HO",
+    "pose": "point_left",
+    "props": [
+     "chips:8|17|26"
+    ]
+   },
+   {
+    "hi": "शनि आपका स्वामी है, और आप अनुशासित और धैर्यवान हैं।",
+    "caps": "*SHANI AAPKA SWAMI HAI | AAP *ANUSHAASIT AUR *DHAIRYAWAAN",
+    "pose": "think_up",
+    "props": [
+     "orb:SHANI"
+    ]
+   },
+   {
+    "hi": "आपकी सबसे बड़ी ताक़त है, मेहनत में डटे रहना और बड़ी ज़िम्मेदारी उठाना।",
+    "caps": "AAPKI SABSE BADI *TAAKAT | *MEHNAT MEIN *DATE RAHNA | AUR *ZIMMEDAARI",
+    "pose": "flex",
+    "props": [
+     "sunbig"
+    ]
+   },
+   {
+    "hi": "बस एक बात का ध्यान रखिए: देर से मिलने वाले नतीजों पर शक करना।",
+    "caps": "BAS EK BAAT KA *DHYAN | *DER SE MILNE WALE | *NATIJON PAR SHAK",
+    "pose": "sad",
+    "props": [
+     "cloud"
+    ]
+   },
+   {
+    "hi": "धीरे चलिए, पर रुकिए मत, और आज ही एक नया क़दम उठाइए।",
+    "caps": "DHEERE CHALO | PAR *RUKO MAT | AAJ HI *EK NAYA KADAM",
+    "pose": "open",
+    "props": [
+     "sunbig",
+     "stars"
+    ]
+   },
+   {
+    "hi": "अगर आपका मूलांक आठ है, तो कमेंट में आठ लिखिए, और फ़ॉलो ज़रूर कीजिए।",
+    "caps": "MULANK 8 HAI? | COMMENT MEIN *8 LIKHO | *FOLLOW KARO",
+    "pose": "viewer",
+    "props": [
+     "sunbig",
+     "say:8"
+    ]
+   }
+  ],
+  "cover": {
+   "l2": "MULANK 8",
+   "sub": "YE VIDEO AAPKE LIYE",
+   "pill": "COMMENT MEIN 8 LIKHO",
+   "props": [
+    "confetti",
+    "sunbig"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "👑 Mulank 8 walo, ye video aapke liye!\n\nAgar aap kisi bhi mahine ki 8, 17 ya 26 tarikh ko paida hue ho, toh aapka Mulank 8 hai. Swami: Shani.\n\nTaakat: mehnat mein date rehna aur badi zimmedaari uthana.\nDhyan rakho: der se milne wale natijon par shak karna.\n\nComment mein 8 likho aur apna din claim karo 👇\nAise aur videos ke liye follow karo ❤️"
+ },
+ {
+  "id": "mulank-9",
+  "category": "mulank",
+  "voice": "hm_omega",
+  "speed": 1.04,
+  "tag": "MULANK 9",
+  "podium": "9",
+  "crown": true,
+  "podium_color": [
+   255,
+   226,
+   140
+  ],
+  "cta_pill": "APNA DIN CLAIM KARO",
+  "lines": [
+   {
+    "hi": "अगर आपका मूलांक नौ है, तो ये वीडियो सिर्फ़ आपके लिए है।",
+    "caps": "AGAR AAPKA *MULANK *9 HAI | YE VIDEO *AAPKE LIYE",
+    "pose": "wave",
+    "props": [
+     "stars"
+    ]
+   },
+   {
+    "hi": "यानी आप किसी भी महीने की नौ, अठारह या सत्ताईस तारीख को पैदा हुए हैं।",
+    "caps": "*9, *18 YA *27 | TARIKH KO JANME HO",
+    "pose": "point_left",
+    "props": [
+     "chips:9|18|27"
+    ]
+   },
+   {
+    "hi": "मंगल आपका स्वामी है, और आप बहादुर और जोशीले हैं।",
+    "caps": "*MANGAL AAPKA SWAMI HAI | AAP *BAHAADUR AUR *JOSHEELE",
+    "pose": "think_up",
+    "props": [
+     "orb:MANGAL"
+    ]
+   },
+   {
+    "hi": "आपकी सबसे बड़ी ताक़त है, हिम्मत और काम करने की ज़बरदस्त ऊर्जा।",
+    "caps": "AAPKI SABSE BADI *TAAKAT | **HIMMAT | AUR ZABARDAST *ENERGY",
+    "pose": "flex",
+    "props": [
+     "sunbig"
+    ]
+   },
+   {
+    "hi": "बस एक बात का ध्यान रखिए: जल्दी ग़ुस्सा आ जाना।",
+    "caps": "BAS EK BAAT KA *DHYAN | *JALDI *GUSSA AANA",
+    "pose": "sad",
+    "props": [
+     "cloud"
+    ]
+   },
+   {
+    "hi": "ऊर्जा को मेहनत में लगाइए, बहस में नहीं, और आज ही एक नया क़दम उठाइए।",
+    "caps": "ENERGY *MEHNAT MEIN | BAHAS MEIN NAHI | AAJ HI *EK NAYA KADAM",
+    "pose": "open",
+    "props": [
+     "sunbig",
+     "stars"
+    ]
+   },
+   {
+    "hi": "अगर आपका मूलांक नौ है, तो कमेंट में नौ लिखिए, और फ़ॉलो ज़रूर कीजिए।",
+    "caps": "MULANK 9 HAI? | COMMENT MEIN *9 LIKHO | *FOLLOW KARO",
+    "pose": "viewer",
+    "props": [
+     "sunbig",
+     "say:9"
+    ]
+   }
+  ],
+  "cover": {
+   "l2": "MULANK 9",
+   "sub": "YE VIDEO AAPKE LIYE",
+   "pill": "COMMENT MEIN 9 LIKHO",
+   "props": [
+    "confetti",
+    "sunbig"
+   ],
+   "pose": "cheer"
+  },
+  "caption": "👑 Mulank 9 walo, ye video aapke liye!\n\nAgar aap kisi bhi mahine ki 9, 18 ya 27 tarikh ko paida hue ho, toh aapka Mulank 9 hai. Swami: Mangal.\n\nTaakat: himmat aur kaam karne ki zabardast energy.\nDhyan rakho: jaldi gussa aa jana.\n\nComment mein 9 likho aur apna din claim karo 👇\nAise aur videos ke liye follow karo ❤️"
+ }
+]
