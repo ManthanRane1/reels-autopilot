@@ -1,0 +1,100 @@
+name: Daily reel
+
+on:
+  schedule:
+    - cron: '20 13 * * *'      # 13:20 UTC = 6:50 PM India time. GitHub can start a few minutes late.
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Make the video and publish it to Pages, but do NOT post to Instagram'
+        type: boolean
+        default: true
+      index:
+        description: 'Force a specific video number (0-14). Leave empty for today''s pick.'
+        required: false
+        default: ''
+      style:
+        description: 'Force a look: paper, chalk, outfit, whiteboard or kinetic. Leave empty for today''s pick.'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-reel
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install ffmpeg and Python packages
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt
+
+      - name: Cache voice model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ig-autopilot/kokoro
+          key: kokoro-v1.0
+
+      - name: Make today's video
+        env:
+          FORCE_INDEX: ${{ github.event.inputs.index }}
+          FORCE_STYLE: ${{ github.event.inputs.style }}
+        run: python factory/run_daily.py
+
+      - name: Publish files to the media branch (free public hosting for Instagram)
+        run: |
+          mkdir -p site
+          cp out/reel-*.mp4 out/cover-*.jpg site/
+          cd site
+          touch .nojekyll
+          git init -q -b media
+          git config user.name "autopilot"
+          git config user.email "autopilot@users.noreply.github.com"
+          git add -A
+          git commit -qm "media $(date -u +%F)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" media
+
+      - name: Post to Instagram
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          DRY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
+        run: |
+          if [ "$DRY" = "true" ]; then
+            python factory/post_instagram.py --dry-run
+          else
+            python factory/post_instagram.py
+          fi
+
+      - name: Save the video as a download (backup)
+        uses: actions/upload-artifact@v4
+        with:
+          name: today-reel
+          path: out/
+          retention-days: 7
+
+      - name: Renew Instagram token (Sundays, needs GH_PAT)
+        if: ${{ github.event_name == 'schedule' }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ "$(date -u +%u)" = "7" ] && [ -n "$GH_TOKEN" ]; then
+            NEW=$(python factory/refresh_token.py) && gh secret set IG_TOKEN --body "$NEW" --repo "${{ github.repository }}" && echo "token renewed"
+          else
+            echo "skipped (not Sunday, or no GH_PAT secret)"
+          fi
