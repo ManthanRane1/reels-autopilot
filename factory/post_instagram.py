@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 import requests
 
-BASE = os.environ.get('IG_API_BASE', 'https://graph.instagram.com').rstrip('/')
+BASE = os.environ.get('IG_API_BASE', 'https://graph.facebook.com').rstrip('/')
 VER = os.environ.get('IG_API_VERSION', 'v21.0')
 
 
