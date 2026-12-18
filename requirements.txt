@@ -1,0 +1,5 @@
+numpy
+scipy
+pillow
+kokoro-onnx
+requests

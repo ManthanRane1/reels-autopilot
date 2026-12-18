@@ -1,0 +1,25 @@
+{
+  "start_date": "2026-12-18",
+  "post_time_note": "Edit the cron line in .github/workflows/daily.yml to change the posting time.",
+  "footers": {
+    "mulank": "(Numerology sirf motivation aur entertainment ke liye hai.)",
+    "money": "(Ye financial advice nahi hai. Soch ke saath mehnat aur sahi planning zaroori hai.)",
+    "love": "",
+    "motivation": ""
+  },
+  "hashtags": {
+    "common": "#hinglish #hindishorts #shorts #reels",
+    "mulank": "#mulank #numerology #ankjyotish #moolank",
+    "money": "#manifestmoney #moneymindset #abundance #wealth",
+    "love": "#manifestlove #selflove #lawofattraction #affirmations",
+    "motivation": "#motivation #successmindset #dailymotivation #mindset"
+  },
+  "styles": [
+    "paper",
+    "chalk",
+    "outfit",
+    "whiteboard",
+    "kinetic"
+  ],
+  "styles_note": "Style rotates day by day in this order. Remove a name to stop using it."
+}
