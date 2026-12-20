@@ -2,7 +2,7 @@ name: Daily reel
 
 on:
   schedule:
-    - cron: '20 13 * * *'      # 13:20 UTC = 6:50 PM India time. GitHub can start a few minutes late.
+    - cron: '35 7 * * *'      # 07:35 UTC = 1:05 PM India time. GitHub can start a few minutes late.     # 13:20 UTC = 6:50 PM India time. GitHub can start a few minutes late.
   workflow_dispatch:
     inputs:
       dry_run:
